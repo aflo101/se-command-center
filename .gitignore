@@ -12,8 +12,9 @@ data/
 # Local machine settings
 .claude/settings.local.json
 
-# Internal source-of-truth doc (kept local; public repo uses README.md)
+# Internal source-of-truth docs (kept local; public repo uses README.md)
 project.md
+business.md
 
 # Secrets / env (keep .env.example tracked as the template)
 *.env
