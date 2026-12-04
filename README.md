@@ -15,7 +15,7 @@ task board, backed by a local SQLite database.
 - **Live dashboard** — active opportunities, pipeline value, POVs in progress, at-risk count
 - **Pipeline Kanban** — five SE stages (Incoming → Discovery → Scoping → POV/Validation → Tech Win/Negotiate) with drag-to-restage
 - **Deal-health scoring** — per-opportunity signals (Executive Sponsor, Technical Champion, Budget Holder Access, Compelling Event, Competition) rolled into a 🟢/🟡/🔴 health, with hover context
-- **Opportunity panel** — status, quick actions, deal-health signals, depth signals (MEDDICC-style), documents (TSP/POV/RFI/BVA), and recent progress
+- **Opportunity panel** — status, quick actions, deal-health signals, depth signals (MEDDICC-style), documents (MEP/POV/RFI/BVA), and recent progress
 - **Tasks** — Today / This Week / Backlog / Completed board with persistence
 - **Open connectors** — outbound integrations (transcript source, conversation intelligence, calendar/email, LLM) are stubbed as documented plugs; see [`v2/CONNECTORS.md`](v2/CONNECTORS.md)
 
